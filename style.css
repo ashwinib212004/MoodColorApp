@@ -1,0 +1,84 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 1s ease;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+
+.container {
+  text-align: center;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  width: 90%;
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #eee;
+  margin-bottom: 20px;
+}
+
+.mood-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.mood-btn {
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border-radius: 50px;
+  cursor: pointer;
+  background: white;
+  color: #333;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mood-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px white;
+}
+
+.quote-box {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-size: 1.2em;
+}
+
+#copyBtn {
+  background: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 1em;
+  color: #333;
+}
+
+#copyBtn:hover {
+  background: #f0f0f0;
+}
+
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  100% {background-position: 100% 50%;}
+}
